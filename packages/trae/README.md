@@ -138,10 +138,11 @@ agent's `POST https://trae-api-cn.mchost.guru/api/agent/v3/llm_utils_chat`:
     its `session_id` when magpie restarts the plugin (on any update). If that
     file can't be read or made, each run of the plugin has a salt of its own,
     as before 0.2.32. `request_id` is the request's own, fresh on every one.
-- **Headers:** TRAE SOLO CN 0.1.69's (`x-ide-version`/`x-app-version`
-  0.1.69, version code 20260917; Trae offers a model only to clients new
-  enough for it): `Authorization: Cloud-IDE-JWT …`, `X-Cloudide-Token`,
-  `x-app-id`, the device headers and `x-uid`.
+- **Headers:** TRAE SOLO CN 0.1.80's (`x-ide-version`/`x-app-version`
+  0.1.80, version code 20261020; Trae offers a model only to clients new
+  enough for it — 0.1.69 read 86 models and no Kuka-T, 0.1.80 reads 91 and
+  lists Kuka-T under `solo_agent`): `Authorization: Cloud-IDE-JWT …`,
+  `X-Cloudide-Token`, `x-app-id`, the device headers and `x-uid`.
 - **Answer:** Trae always answers in its own SSE events:
   - `output` gives `response`/`content` and `reasoning_content`/`reasoning`.
     Text under `message`, `delta` or an event with no name is the answer's

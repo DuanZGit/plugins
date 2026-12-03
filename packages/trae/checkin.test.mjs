@@ -37,9 +37,9 @@ test("a check-in page is sent as the account, its answer back as it is", async (
     expect(r.headers.get("x-device-id")).toBe("166487253502651")
     expect(r.headers.get("x-device-type")).toBe("Windows")
     expect(r.headers.get("x-os-version")).toBe("10.0.22631")
-    expect(r.headers.get("x-app-version")).toBe("0.1.69")
+    expect(r.headers.get("x-app-version")).toBe("0.1.80")
     expect(r.headers.get("x-device-brand")).toBeTruthy()
-    expect(r.headers.get("user-agent")).toMatch(/^Mozilla\/5\.0 \(Windows NT 10\.0; Win64; x64\) .*TRAE-SOLO-CN\/0\.1\.69 Chrome\/[\d.]+ Electron\/[\d.]+ Safari\/537\.36$/)
+    expect(r.headers.get("user-agent")).toMatch(/^Mozilla\/5\.0 \(Windows NT 10\.0; Win64; x64\) .*TRAE-SOLO-CN\/0.1.80 Chrome\/[\d.]+ Electron\/[\d.]+ Safari\/537\.36$/)
     expect(r.headers.get("user-agent")).not.toMatch(/Bun/)
     // not the chat's
     for (const h of ["x-uid", "x-ide-token", "x-cloudide-token", "x-ide-version", "x-machine-id"]) expect(r.headers.has(h)).toBe(false)

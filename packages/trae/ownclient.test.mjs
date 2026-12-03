@@ -86,7 +86,7 @@ test("the account the client is signed in as checks in on the client's device an
   expect(h.get("x-os-version")).toBe(m.os)
   // the account's own token, never the client's
   expect(h.get("authorization")).toBe("Cloud-IDE-JWT jwt-1")
-  expect(h.get("x-app-version")).toBe("0.1.69")
+  expect(h.get("x-app-version")).toBe("0.1.80")
   // read, never written
   expect(readFileSync(file, "utf8")).toBe(before)
   expect(statSync(file).mtimeMs).toBe(mtime)

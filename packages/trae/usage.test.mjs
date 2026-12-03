@@ -96,9 +96,9 @@ test("the lists are asked in one batch, as TRAE SOLO CN asks them, and DeepSeek 
     functions: ["chat_v3", "solo_work_lite", "solo_agent", "solo_agent_lite", "solo_coder", "builder_v3", "builder"], agent_type: "", current_config_info: { config_name: "", is_custom_model: false },
     mode_type: 0, access_type: 0, ab_force_vids: "", ab_autotest_advanced_mode: 0, show_custom_model: true,
   })
-  expect(r.headers.get("x-ide-version")).toBe("0.1.69")
-  expect(r.headers.get("x-ide-version-code")).toBe("20260917")
-  expect(r.headers.get("x-app-version-code")).toBe("20260917")
+  expect(r.headers.get("x-ide-version")).toBe("0.1.80")
+  expect(r.headers.get("x-ide-version-code")).toBe("20261020")
+  expect(r.headers.get("x-app-version-code")).toBe("20261020")
   // the IDE's helpers, custom-model slots, configs switched off and other functions' models aren't models to pick
   // and DeepSeek's Max a model of its own (glm-5.2 names no __max model)
   expect(Object.keys(live)).toEqual(["glm-5.2", "deepseek-v4.1-flash", "deepseek-v4.1-flash-max"])

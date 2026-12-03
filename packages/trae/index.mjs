@@ -88,12 +88,13 @@ const SITES = {
     appId: "6eefa01c-1036-4c7e-9ca5-d891f63bfcd8",
     ideVersion: "3.3.65", // named to the authorization page
     ideVersionCode: "20260401",
-    // the client the model host is told it serves: TRAE SOLO CN 0.1.69, as
+    // the client the model host is told it serves: TRAE SOLO CN 0.1.80, as
     // its ai-agent names itself (same app id). Trae offers a model only to
-    // clients new enough for it, and an April IDE was offered no
-    // deepseek-v4.1-flash.
-    clientVersion: "0.1.69",
-    clientVersionCode: "20260917",
+    // clients new enough for it: an April IDE was offered no
+    // deepseek-v4.1-flash, and 0.1.69 read 86 models without Kuka-T, which
+    // TRAE CN has offered since 2026-12-03 while 0.1.80 reads 91 with it.
+    clientVersion: "0.1.80",
+    clientVersionCode: "20261020",
     pluginVersion: "2.3.24254",
     brand: "ASUS TUF Gaming A15 FA507RM_FA507RM",
     // the IDE's chat functions: the classic IDE's agent, then SOLO's Work
